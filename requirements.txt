@@ -1,0 +1,10 @@
+pandas
+numpy
+duckdb
+scikit-learn
+lightgbm
+shap
+streamlit
+plotly
+folium
+streamlit-folium
